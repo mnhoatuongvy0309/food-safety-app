@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:#fff7f0;
+  color:#333;
+}
+
+#root{
+  min-height:100vh;
+}
+
+.app-container{
+  max-width:700px;
+  margin:auto;
+  padding:20px;
+}
+
+.header{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.header h1{
+  font-size:28px;
+  color:#ff8c00;
+  margin-bottom:8px;
+}
+
+.header p{
+  color:#666;
+  font-size:14px;
+}
+
+.card-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:16px;
+}
+
+.card{
+  background:white;
+  border-radius:16px;
+  padding:20px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.card:hover{
+  transform:translateY(-2px);
+}
+
+.card svg{
+  color:#ff8c00;
+  margin-bottom:12px;
+}
+
+.card h2{
+  font-size:18px;
+  margin-bottom:8px;
+}
+
+.card p{
+  color:#666;
+  font-size:14px;
+}
+
+@media(min-width:768px){
+  .card-grid{
+    grid-template-columns:1fr 1fr;
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SmartClass",
+  "short_name": "SmartClass",
+  "description": "food-safety-app",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+  
+}
